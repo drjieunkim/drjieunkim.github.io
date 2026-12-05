@@ -19,6 +19,8 @@ title: "CV"
 ### University Service
 
 ::: {.timeline}
+- [2026–Present]{.tl-date} [**Faculty Advisor**, Teacher Certification Program Student Study Group, Soongsil University<br>숭실대학교 교직이수 소모임 지도교수]{.tl-body}
+- [2026–Present]{.tl-date} [**Faculty Advisor**, Faculty-Led Reading and Discussion Seminar, Soongsil University<br>숭실대학교 교수와 함께 하는 독서토론 세미나 지도교수]{.tl-body}
 - [2023–2024]{.tl-date} [**Core Member**, Multiʻōlelo, University of Hawai‘i at Mānoa]{.tl-body}
 - [2022–2023]{.tl-date} [**Representative**, Kongari (콩알이), Korean Conversation Group, University of Hawai‘i at Mānoa]{.tl-body}
 - [2022–2023]{.tl-date} [**Representative**, Interuniversity PhD Student Network (iUP)<br>University of Hawai‘i at Mānoa, University of Western Ontario, and University College London]{.tl-body}
