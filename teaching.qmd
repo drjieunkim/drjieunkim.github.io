@@ -13,7 +13,7 @@ title: "Teaching"
 ::: {.timeline}
 - [2026 Fall]{.tl-date} [**Instructor**, Department of English Language and Literature<br>*Methods in Foreign Language Teaching and Research Materials* (외국어 교과 교재 연구 및 지도법)<br>*English Career Design* (영어 커리어 디자인)]{.tl-body}
 - [2026 Spring]{.tl-date} [**Instructor**, Department of English Language and Literature<br>*Teaching English as a Second/Foreign Language* (영어교육론)<br>*English and Society* (영어와 사회)]{.tl-body}
-- [2025 Fall]{.tl-date} [**Instructor**, Department of English Language and Literature<br>*English Vocabulary Analysis* (영어어휘분석)<br>*Essential Writing and Editing Skills*]{.tl-body}
+- [2025 Fall]{.tl-date} [**Instructor**, Department of English Language and Literature<br>*English Vocabulary Analysis* (영어 어휘 분석)<br>*Essential Writing and Editing Skills*]{.tl-body}
 :::
 
 ### University of Hawai‘i at Mānoa
@@ -46,6 +46,8 @@ title: "Teaching"
 ## Teacher Education
 
 ::: {.timeline}
+- [2026.12]{.tl-date} [**Invited Lecturer**, 2026 EBSe Teacher Network (13th Cohort) Annual Workshop, Korea Educational Broadcasting System (EBS)<br>*AI and the Changing Landscape of English Education and Assessment: New Questions We Face*<br>2026년 제13기 EBSe 활용교사단 성과 워크숍 특강, 한국교육방송공사(EBS)<br>「영어교육·평가의 변화와 AI: 우리가 마주하는 새로운 질문들」]{.tl-body}
+- [2026.10–11]{.tl-date} [**Lead Instructor, Constructed-Response and Essay Item Development**, Capacity-Building Training for Item Writers of the AI Assessment System (K-DOT), Jeonbuk State Office of Education, organized by EBS Media<br>2026 전북교육청 AI 평가시스템(K-DOT) 문항 출제 위원 역량 강화 연수 서·논술형 문항 출제 강사<br>Online (Oct. 31–Nov. 1, 6 hours) and on-site (Nov. 20–22, 24-hour program), KB Insurance Injaenium Sacheon Training Center]{.tl-body}
 - [2020]{.tl-date} [**Research Consultant**, Program Development for Middle and High School Transition Period, Korea Institute for Curriculum and Evaluation (KICE)<br>한국교육과정평가원 중·고 전환기 프로그램 개발 연구 자문]{.tl-body}
 - [2018]{.tl-date} [**Teacher Trainer**, Samsung Dream Class College Mentor Training, Samsung Welfare Foundation<br>삼성드림클래스 대학생 멘토 연수 강사]{.tl-body}
 - [2016]{.tl-date} [**Member**, Practical English Education Research Group (Visual Thinking), Daejeon Metropolitan Office of Education<br>실용영어교육 연구회(Visual Thinking 연구회) 회원]{.tl-body}
