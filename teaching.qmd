@@ -11,9 +11,9 @@ title: "Teaching"
 ### Soongsil University
 
 ::: {.timeline}
-- [2026 Fall]{.tl-date} [**Instructor**, Department of English Language and Literature<br>*Methods in Foreign Language Teaching and Research Materials*<br>*English Career Design*]{.tl-body}
-- [2026 Spring]{.tl-date} [**Instructor**, Department of English Language and Literature<br>*Teaching English as a Second/Foreign Language*<br>*English and Society*]{.tl-body}
-- [2025 Fall]{.tl-date} [**Instructor**, Department of English Language and Literature<br>*English Vocabulary Analysis*<br>*Essential Writing and Editing Skills*]{.tl-body}
+- [2026 Fall]{.tl-date} [**Instructor**, Department of English Language and Literature<br>*Methods in Foreign Language Teaching and Research Materials* (외국어 교과 교재 연구 및 지도법)<br>*English Career Design* (영어 커리어 디자인)]{.tl-body}
+- [2026 Spring]{.tl-date} [**Instructor**, Department of English Language and Literature<br>*Teaching English as a Second/Foreign Language* (영어교육론)<br>*English and Society* (영어와 사회)]{.tl-body}
+- [2025 Fall]{.tl-date} [**Instructor**, Department of English Language and Literature<br>*English Vocabulary Analysis* (영어어휘분석)<br>*Essential Writing and Editing Skills*]{.tl-body}
 :::
 
 ### University of Hawai‘i at Mānoa
@@ -28,28 +28,29 @@ title: "Teaching"
 ### Seoul National University
 
 ::: {.timeline}
-- [2018]{.tl-date} [**Teaching Assistant**, College English Education, Department of English Language and Literature, School of Humanities]{.tl-body}
-- [2017–2018]{.tl-date} [**Tutor**, Sublime Learning Group, Center for Teaching and Learning]{.tl-body}
+- [2018]{.tl-date} [**Teaching Assistant**, College English, Seoul National University<br>서울대학교 대학영어 교과목 T.A.]{.tl-body}
+- [2017–2018]{.tl-date} [**Tutor**, Sublime Learning Community, Center for Basic Learning, Seoul National University<br>서울대학교 기초학습센터 서브라임 학습공동체 교과목 튜터]{.tl-body}
 :::
 
 ## Secondary School Teaching
 
 ::: {.timeline}
-- [2019–2021]{.tl-date} [**Full-time English Teacher**, Daedeok High School, Daejeon, South Korea]{.tl-body}
-- [2019]{.tl-date} [**Mentor**, The Dream Ladder Scholarship Program of the Lottery Fund, Department of Education, South Korea]{.tl-body}
-- [2016]{.tl-date} [**Full-time English Teacher**, Daedeok High School, Daejeon, South Korea]{.tl-body}
-- [2011–2015]{.tl-date} [**Full-time English Teacher**, Daejeon Jeonmin Middle School, Daejeon, South Korea]{.tl-body}
-- [2008]{.tl-date} [**Teaching Assistant**, Neungyule English Camp for Elementary School Students, Neungyule Education, South Korea]{.tl-body}
+- [2016–2021]{.tl-date} [**Full-time English Teacher**, Daedeok High School, Daejeon, South Korea<br>대전 대덕고등학교 영어교사 (2017–2018 대학원 파견 기간 제외)]{.tl-body}
+- [2019]{.tl-date} [**Mentor**, The Dream Ladder Scholarship Program of the Lottery Fund, South Korea<br>복권기금 꿈사다리 장학사업 멘토]{.tl-body}
+- [2015]{.tl-date} [**Program Coordinator**, English Reading School and International Class Exchange Program<br>영어독서학교 및 해외수업교류학교 운영]{.tl-body}
+- [2013–2014]{.tl-date} [**Program Coordinator**, Youth International Exchange Volunteer Corps<br>청소년국제교류봉사단 운영]{.tl-body}
+- [2011–2015]{.tl-date} [**Full-time English Teacher**, Daejeon Jeonmin Middle School, Daejeon, South Korea<br>대전전민중학교 영어교사]{.tl-body}
+- [2008]{.tl-date} [**Teaching Assistant**, Neungyule English Camp for Elementary School Students, Neungyule Education, South Korea<br>능률교육 초등학생 영어캠프 보조교사]{.tl-body}
 :::
 
 ## Teacher Education
 
 ::: {.timeline}
-- [2020]{.tl-date} [**Research Consultant**, Program Development for Middle and High School Transition Period, Korea Institute for Curriculum and Evaluation]{.tl-body}
-- [2018]{.tl-date} [**Teacher Trainer**, Samsung Dream Class College Mentor Training, Samsung Welfare Foundation]{.tl-body}
-- [2016]{.tl-date} [**Researcher**, Practical English Education Research Group, Daejeon Metropolitan Office of Education]{.tl-body}
-- [2014]{.tl-date} [**President**, Creativity and Human Character English Research Group, Daejeon Metropolitan Office of Education]{.tl-body}
-- [2014]{.tl-date} [**Vice-President (Consultant)**, Teaching Group-Consulting Project, Daejeon Metropolitan Office of Education]{.tl-body}
+- [2020]{.tl-date} [**Research Consultant**, Program Development for Middle and High School Transition Period, Korea Institute for Curriculum and Evaluation (KICE)<br>한국교육과정평가원 중·고 전환기 프로그램 개발 연구 자문]{.tl-body}
+- [2018]{.tl-date} [**Teacher Trainer**, Samsung Dream Class College Mentor Training, Samsung Welfare Foundation<br>삼성드림클래스 대학생 멘토 연수 강사]{.tl-body}
+- [2016]{.tl-date} [**Member**, Practical English Education Research Group (Visual Thinking), Daejeon Metropolitan Office of Education<br>실용영어교육 연구회(Visual Thinking 연구회) 회원]{.tl-body}
+- [2014]{.tl-date} [**President**, Creativity and Character Education Research Group (F.M. Mode), Daejeon Metropolitan Office of Education<br>창의·인성 수업연구회(F.M. mode) 회장]{.tl-body}
+- [2014]{.tl-date} [**Secretary General**, Classroom Teaching Group Consulting (Subject Research Group), Daejeon Seobu District Office of Education<br>대전서부교육지원청 수업그룹컨설팅(교과연구회) 총무]{.tl-body}
 :::
 
 ## Awards & Certificates
@@ -57,24 +58,26 @@ title: "Teaching"
 ### Teaching Awards
 
 ::: {.timeline}
-- [2026]{.tl-date} [**Innovative Teaching Excellence Award**, College Education Innovation Center, Soongsil University]{.tl-body}
-- [2014]{.tl-date} [**1st Place**, Classroom Teaching Improvement Research Competition (Research topic: Flipped Classroom), Daejeon Metropolitan Office of Education]{.tl-body}
-- [2013]{.tl-date} [**1st Place**, Education Informatization Research Competition (Research topic: Developing an Electronic Textbook), Daejeon Metropolitan Office of Education]{.tl-body}
-- [2013]{.tl-date} [**Minister's Prize**, Free Semester Program Idea Contest, Ministry of Education]{.tl-body}
-- [2012, 2013]{.tl-date} [**Teacher with Excellence Award**, Middle School English Debate Regional Contest, Daejeon Metropolitan Office of Education]{.tl-body}
-- [2012]{.tl-date} [**Merit Award for Educational Activity**, Daejeon Metropolitan Office of Education]{.tl-body}
+- [2026]{.tl-date} [**Innovative Teaching Excellence Award**, College Education Innovation Center, Soongsil University<br>숭실대학교 대학교육혁신원 교수법 혁신 우수상]{.tl-body}
+- [2014]{.tl-date} [**Grade 3 Award**, 16th Classroom Teaching Improvement Research Competition, Daejeon Metropolitan Office of Education<br>제16회 교실수업개선실천사례 연구발표대회 3등급<br>*Flipped Class로 학습동기 grow, 영어실력 bloom*]{.tl-body}
+- [2013]{.tl-date} [**Minister's Award**, Free Semester Program Idea Contest, Ministry of Education<br>자유학기제 공모 교육부장관상]{.tl-body}
+- [2013]{.tl-date} [**Grade 1 Award**, 7th Education Informatization Research Competition (Daejeon Preliminary), Daejeon Metropolitan Office of Education<br>제7회 교육정보화연구대회 대전예선대회 1등급<br>*맞춤형 디지털교과서와 함께 언제, 어디서나 U-learning English*]{.tl-body}
+- [2012, 2013]{.tl-date} [**Advising Teacher Award**, Middle School English Debate Contest, Daejeon Seobu District Office of Education<br>대전서부 중학생 영어토론대회 지도교사상]{.tl-body}
+- [2012]{.tl-date} [**Commendation for Educational Merit**, Superintendent of Daejeon Seobu District Office of Education<br>교육활동유공 교육장 표창]{.tl-body}
+- [2010]{.tl-date} [**Gold Prize**, English Teaching Demonstration Contest, Korea National University of Education<br>한국교원대학교 영어과 수업시연대회 금상]{.tl-body}
+- [2009]{.tl-date} [**Silver Prize**, Classroom Teaching Video Contest for Pre-service Teachers, Korea National University of Education<br>교육실습생 대상 수업동영상 공모 은상]{.tl-body}
 :::
 
 ### Certificates
 
 ::: {.timeline}
 - [2019]{.tl-date} [**Trainer of Teachers (TOT) Certified Teacher**, Daejeon Metropolitan Office of Education]{.tl-body}
-- [2014]{.tl-date} [**Teaching English in English (TEE) Certified Teacher**, Daejeon Metropolitan Office of Education]{.tl-body}
-- [2014]{.tl-date} [**Secondary Teacher Certification (English), 1st Level**, Daejeon Metropolitan Office of Education]{.tl-body}
-- [2013]{.tl-date} [**TESOL Certificate**, UCC Center]{.tl-body}
-- [2013]{.tl-date} [**Teacher Certification (Korean as a Foreign Language), 3rd Level**, Ministry of Culture, Sports and Tourism]{.tl-body}
-- [2011]{.tl-date} [**Secondary Teacher Certification (English), 2nd Level**, Ministry of Education]{.tl-body}
-- [2011]{.tl-date} [**Secondary Teacher Certification (History), 2nd Level**, Ministry of Education]{.tl-body}
+- [2014]{.tl-date} [**Teaching English in English (TEE) Certified Teacher**, Daejeon Metropolitan Office of Education<br>우수 영어교사 인증제 TEE 인증]{.tl-body}
+- [2014]{.tl-date} [**Secondary Teacher Certification (English), 1st Level**, Daejeon Metropolitan Office of Education<br>중등학교 정교사 1급 (영어)]{.tl-body}
+- [2013]{.tl-date} [**TESOL Certificate**, UCC Center<br>TESOL 자격]{.tl-body}
+- [2013]{.tl-date} [**Teacher Certification (Korean as a Foreign Language), 3rd Level**, Ministry of Culture, Sports and Tourism<br>한국어교원자격 3급 (서울대학교 평생교육원 한국어교원 양성과정 수료)]{.tl-body}
+- [2011]{.tl-date} [**Secondary Teacher Certification (English), 2nd Level**, Ministry of Education<br>중등학교 정교사 2급 (영어)]{.tl-body}
+- [2011]{.tl-date} [**Secondary Teacher Certification (History), 2nd Level**, Ministry of Education<br>중등학교 정교사 2급 (역사)]{.tl-body}
 :::
 
 :::
