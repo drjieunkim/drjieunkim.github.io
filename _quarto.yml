@@ -7,7 +7,7 @@ project:
 
 website:
   title: "Jieun Kim"
-  site-url: https://jieunnow.github.io
+  site-url: https://drjieunkim.github.io
   description: "Language testing, fairness, and open science"
   navbar:
     left:

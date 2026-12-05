@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&display=swap');
+
+:root {
+  --navy: #1f3a68;
+  --navy-light: #eef2f8;
+  --text: #222;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+}
+
+/* 기본 글꼴과 색 */
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  color: var(--text);
+  line-height: 1.75;
+}
+h1, h2, h3, .navbar-brand, .title {
+  font-family: 'Noto Serif KR', serif;
+  color: var(--navy);
+}
+h2 {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: .3rem;
+  margin-top: 2.2rem;
+}
+a { color: var(--navy); }
+
+/* 상단 메뉴 */
+.navbar {
+  background-color: #fff !important;
+  border-bottom: 3px solid var(--navy);
+}
+.navbar .navbar-brand,
+.navbar .nav-link { color: var(--navy) !important; }
+.navbar .nav-link.active { font-weight: 700; }
+
+/* 뉴스 목록 */
+.news ul { list-style: none; padding-left: 0; }
+.news li { padding: .45rem 0; border-bottom: 1px solid var(--line); }
+.news-date {
+  display: inline-block;
+  min-width: 6rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 논문·발표 항목 */
+.entry { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.entry p { margin-bottom: .35rem; }
+.entry-date { color: var(--muted); font-size: .9rem; }
+.entry-type {
+  display: inline-block;
+  font-size: .75rem;
+  color: var(--navy);
+  background: var(--navy-light);
+  padding: .05rem .5rem;
+  border-radius: 4px;
+  margin-left: .4rem;
+}
+
+/* PDF·Slides·OSF 버튼 */
+.btn-pill {
+  display: inline-block;
+  padding: .1rem .75rem;
+  margin: .15rem .3rem .15rem 0;
+  border: 1px solid var(--navy);
+  border-radius: 999px;
+  font-size: .8rem;
+  text-decoration: none;
+}
+.btn-pill:hover { background: var(--navy); color: #fff; }
+
+/* 오픈 사이언스 배지 */
+.os-badge {
+  display: inline-block;
+  padding: .05rem .55rem;
+  margin-right: .3rem;
+  border-radius: 4px;
+  font-size: .72rem;
+  font-weight: 700;
+  color: #fff;
+}
+.os-badge.data      { background: #2e7d32; }
+.os-badge.materials { background: #1565c0; }
+.os-badge.prereg    { background: #6a1b9a; }
+.os-badge.preprint  { background: #c2410c; }
+
+/* 탭 */
+.panel-tabset .nav-link.active {
+  color: var(--navy);
+  border-top: 3px solid var(--navy);
+  font-weight: 700;
+}
+
+/* 안내 상자 (지도학생 모집 등) */
+.callout-box {
+  background: var(--navy-light);
+  border-left: 4px solid var(--navy);
+  padding: 1rem 1.2rem;
+  border-radius: 4px;
+  margin: 1rem 0;
+}
+
+/* 타임라인 (Teaching, CV 등) */
+.timeline ul { list-style: none; padding-left: 0; }
+.timeline li {
+  display: flex;
+  gap: 1.2rem;
+  padding: .6rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.tl-date {
+  flex: 0 0 7.5rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.tl-body { flex: 1; }
+@media (max-width: 600px) {
+  .timeline li { flex-direction: column; gap: .1rem; }
+}
+
+/* APA 참고문헌 목록 (hanging indent) */
+.ref-list ul { list-style: none; padding-left: 0; }
+.ref-list li {
+  padding-left: 2em;
+  text-indent: -2em;
+  margin-bottom: .8rem;
+}
