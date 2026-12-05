@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "files/*"
+    - "images/*"
+
+website:
+  title: "Jieun Kim"
+  site-url: https://jieunnow.github.io
+  description: "Language testing, fairness, and open science"
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Talks & Workshops
+        href: talks.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: CV
+        href: cv.qmd
+    right:
+      - icon: envelope
+        href: mailto:jieunkim@ssu.ac.kr
+        aria-label: Email
+  page-footer:
+    center: "© 2026 Jieun Kim · Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    grid:
+      body-width: 1200px

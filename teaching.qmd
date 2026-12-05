@@ -1,0 +1,93 @@
+---
+title: "Teaching"
+---
+
+🏆 **Innovative Teaching Excellence Award** (2026), College Education Innovation Center, Soongsil University
+
+::: {.panel-tabset}
+
+## University Teaching
+
+### Soongsil University
+
+::: {.timeline}
+- [2026 Fall]{.tl-date} [**Instructor**, Department of English Language and Literature<br>*Methods in Foreign Language Teaching and Research Materials*<br>*English Career Design*]{.tl-body}
+- [2026 Spring]{.tl-date} [**Instructor**, Department of English Language and Literature<br>*Teaching English as a Second/Foreign Language*<br>*English and Society*]{.tl-body}
+- [2025 Fall]{.tl-date} [**Instructor**, Department of English Language and Literature<br>*English Vocabulary Analysis*<br>*Essential Writing and Editing Skills*]{.tl-body}
+:::
+
+### University of Hawai‘i at Mānoa
+
+::: {.timeline}
+- [2025 Spring]{.tl-date} [**Instructor**, Department of Second Language Studies<br>*SLS 311 Second Language Testing*]{.tl-body}
+- [2024]{.tl-date} [**Teaching Assistant**, Department of Second Language Studies<br>*SLS 170 Language by the Numbers*]{.tl-body}
+- [2022–2023]{.tl-date} [**Guest Lecturer**, Department of Second Language Studies<br>*SLS 611 Second Language Testing* (Fall 2023)<br>*SLS 613 Second Language Listening and Speaking* (Fall 2023)<br>*SLS 303 Second Language Teaching* (Spring 2023)<br>*SLS 490 Second Language Testing* (Spring 2022)]{.tl-body}
+- [2022–2023]{.tl-date} [**Teaching Apprentice**, Department of Second Language Studies<br>*SLS 312 Techniques in Second Language Teaching: Reading & Writing* (Spring 2023)<br>*SLS 311 (formerly SLS 490) Second Language Testing* (Spring 2022)<br>*SLS 280 Bilingualism* (Spring 2022)]{.tl-body}
+:::
+
+### Seoul National University
+
+::: {.timeline}
+- [2018]{.tl-date} [**Teaching Assistant**, College English Education, Department of English Language and Literature, School of Humanities]{.tl-body}
+- [2017–2018]{.tl-date} [**Tutor**, Sublime Learning Group, Center for Teaching and Learning]{.tl-body}
+:::
+
+## Secondary School Teaching
+
+::: {.timeline}
+- [2019–2021]{.tl-date} [**Full-time English Teacher**, Daedeok High School, Daejeon, South Korea]{.tl-body}
+- [2019]{.tl-date} [**Mentor**, The Dream Ladder Scholarship Program of the Lottery Fund, Department of Education, South Korea]{.tl-body}
+- [2016]{.tl-date} [**Full-time English Teacher**, Daedeok High School, Daejeon, South Korea]{.tl-body}
+- [2011–2015]{.tl-date} [**Full-time English Teacher**, Daejeon Jeonmin Middle School, Daejeon, South Korea]{.tl-body}
+- [2008]{.tl-date} [**Teaching Assistant**, Neungyule English Camp for Elementary School Students, Neungyule Education, South Korea]{.tl-body}
+:::
+
+## Teacher Education
+
+::: {.timeline}
+- [2020]{.tl-date} [**Research Consultant**, Program Development for Middle and High School Transition Period, Korea Institute for Curriculum and Evaluation]{.tl-body}
+- [2018]{.tl-date} [**Teacher Trainer**, Samsung Dream Class College Mentor Training, Samsung Welfare Foundation]{.tl-body}
+- [2016]{.tl-date} [**Researcher**, Practical English Education Research Group, Daejeon Metropolitan Office of Education]{.tl-body}
+- [2014]{.tl-date} [**President**, Creativity and Human Character English Research Group, Daejeon Metropolitan Office of Education]{.tl-body}
+- [2014]{.tl-date} [**Vice-President (Consultant)**, Teaching Group-Consulting Project, Daejeon Metropolitan Office of Education]{.tl-body}
+:::
+
+## Awards & Certificates
+
+### Teaching Awards
+
+::: {.timeline}
+- [2026]{.tl-date} [**Innovative Teaching Excellence Award**, College Education Innovation Center, Soongsil University]{.tl-body}
+- [2014]{.tl-date} [**1st Place**, Classroom Teaching Improvement Research Competition (Research topic: Flipped Classroom), Daejeon Metropolitan Office of Education]{.tl-body}
+- [2013]{.tl-date} [**1st Place**, Education Informatization Research Competition (Research topic: Developing an Electronic Textbook), Daejeon Metropolitan Office of Education]{.tl-body}
+- [2013]{.tl-date} [**Minister's Prize**, Free Semester Program Idea Contest, Ministry of Education]{.tl-body}
+- [2012, 2013]{.tl-date} [**Teacher with Excellence Award**, Middle School English Debate Regional Contest, Daejeon Metropolitan Office of Education]{.tl-body}
+- [2012]{.tl-date} [**Merit Award for Educational Activity**, Daejeon Metropolitan Office of Education]{.tl-body}
+:::
+
+### Certificates
+
+::: {.timeline}
+- [2019]{.tl-date} [**Trainer of Teachers (TOT) Certified Teacher**, Daejeon Metropolitan Office of Education]{.tl-body}
+- [2014]{.tl-date} [**Teaching English in English (TEE) Certified Teacher**, Daejeon Metropolitan Office of Education]{.tl-body}
+- [2014]{.tl-date} [**Secondary Teacher Certification (English), 1st Level**, Daejeon Metropolitan Office of Education]{.tl-body}
+- [2013]{.tl-date} [**TESOL Certificate**, UCC Center]{.tl-body}
+- [2013]{.tl-date} [**Teacher Certification (Korean as a Foreign Language), 3rd Level**, Ministry of Culture, Sports and Tourism]{.tl-body}
+- [2011]{.tl-date} [**Secondary Teacher Certification (English), 2nd Level**, Ministry of Education]{.tl-body}
+- [2011]{.tl-date} [**Secondary Teacher Certification (History), 2nd Level**, Ministry of Education]{.tl-body}
+:::
+
+:::
+
+## Advising {#advising}
+
+::: {.callout-box}
+**🧑‍🎓 석사 지도학생 모집**
+
+언어평가, 평가의 공정성, 정량 연구방법, 제2언어 습득에 관심 있는 대학원 진학 희망자를 모집합니다.  
+통계나 프로그래밍 경험이 없어도 괜찮습니다. 연구에 대한 호기심과 성실함이 가장 중요합니다.
+
+**지원 전 연락 방법**: 간단한 자기소개, 관심 연구 주제, 학부 전공을 적어 [jieunkim@ssu.ac.kr](mailto:jieunkim@ssu.ac.kr)로 보내주세요.
+:::
+
+**Now accepting Master's advisees.** Prospective students interested in language testing, fairness, and quantitative methods are welcome to contact me by email.

@@ -1,0 +1,85 @@
+---
+title: "Talks & Workshops"
+---
+
+::: {.panel-tabset}
+
+## Invited Talks
+
+::: {.entry}
+[2027.01.22–23]{.entry-date} [Featured Speaker · Upcoming]{.entry-type}
+
+**Navigating the Digital Shift: Note-Taking Modality Effects in L2 Listening Tests**\
+The 46th Thailand TESOL International Conference, The Crystal Hotel, Hat Yai, Thailand
+
+[Conference website](https://tesol.conferences.in.th){.btn-pill}
+
+::: {.entry}
+[2026.12.19]{.entry-date} [Invited Colloquium · Upcoming]{.entry-type}
+
+**손글씨 vs. 타이핑: 영어 듣기 평가에서 노트테이킹의 효과**  
+*Handwriting vs. Typing: The Effects of Note-Taking in English Listening Assessment*  
+Joint Colloquium, Department of English, Graduate School of TESOL, and Department of AI & English, Cyber Hankuk University of Foreign Studies, Seoul  
+사이버한국외국어대학교 영어학부·TESOL대학원·일반대학원 AI&English학과 공동개최 콜로키엄
+
+[Related article](https://doi.org/10.1002/tesq.70185){.btn-pill}
+:::
+
+::: {.entry}
+[2026.12.04]{.entry-date} [Invited Seminar · Online]{.entry-type}
+
+**Reassessing Automated Essay Scoring with Large Language Models: Evidence from API and GUI Interfaces**  
+Language Assessment and Technologies Research Group, National Institute of Education (NIE), Nanyang Technological University, Singapore
+
+[Event page](https://www.ntu.edu.sg/nie/news-events/events/detail/2026/12/04/default-calendar/4-dec-seminar-on-'reassessing-automated-essay-scoring-with-large-language-models--evidence-from-api-and-gui-interfaces){.btn-pill} [Related article](https://doi.org/10.1016/j.asw.2026.101080){.btn-pill}
+:::
+
+::: {.entry}
+[2026.12.04]{.entry-date} [Invited Lecture]{.entry-type}
+
+**영어교육·평가의 변화와 AI: 우리가 마주하는 새로운 질문들**  
+*AI and the Changing Landscape of English Education and Assessment: New Questions We Face*  
+2026 EBSe Teacher Network (13th Cohort) Annual Workshop, Korea Educational Broadcasting System (EBS)  
+2026년 제13기 EBSe 활용교사단 성과 워크숍, 한국교육방송공사(EBS)
+:::
+
+## Workshops & Teacher Training
+
+::: {.entry}
+[2026.10–11]{.entry-date} [Teacher Training · Lead Instructor]{.entry-type}
+
+**서·논술형 문항 출제 (Constructed-Response and Essay Item Development)**  
+Capacity-Building Training for Item Writers of the AI Assessment System (K-DOT), Jeonbuk State Office of Education, organized by EBS Media  
+2026 전북교육청 AI 평가시스템(K-DOT) 문항 출제 위원 역량 강화 연수
+
+- Online training: October 31–November 1, 2026 (6 hours)
+- On-site training: November 20–22, 2026 (24-hour program), KB Insurance Injaenium Sacheon Training Center
+:::
+
+::: {.entry}
+[2026.11.11]{.entry-date} [Statistics Workshop · Online]{.entry-type}
+
+**R로 시작하는 연구 통계 첫걸음**  
+*First Steps in Research Statistics with R*  
+Research Methods Workshop (Session 2), The Korea English Education Society (KEES)  
+한국영어교과교육학회 통계 특강 2차
+:::
+
+::: {.entry}
+[2026.05.02]{.entry-date} [Research Methods Workshop · Online]{.entry-type}
+
+**Rasch 모델을 활용한 언어측정 및 평가**  
+*Language Measurement and Assessment Using the Rasch Model*  
+2026 ALAK Research Methods Workshop Series (Session 2), Applied Linguistics Association of Korea (ALAK)
+
+[Workshop notice](https://alak.or.kr/bbs/workshop/2a75a362-cc24-4074-baa1-feb99d1b0078){.btn-pill}
+:::
+
+::: {.entry}
+[2026.04.23]{.entry-date} [Statistics Workshop · Online]{.entry-type}
+
+**논문 작성을 위한 실전 데이터 통계 입문과 Jamovi 활용**  
+*Introduction to Applied Statistics for Research Writing Using Jamovi*  
+Research Methods Workshop (Session 1), The Korea English Education Society (KEES), approx. 100 registered participants  
+한국영어교과교육학회 첫 통계 특강
+:::

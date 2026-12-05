@@ -1,0 +1,26 @@
+---
+title: "CV"
+---
+
+[📄 Download full CV (PDF)](files/cv.pdf){.btn-pill}  
+*Last updated: December 2026*
+
+## Professional Service
+
+### Professional Organizations
+
+::: {.timeline}
+- [2026–Present]{.tl-date} [**Treasurer**, The Korea Association of Teachers of English (KATE)<br>한국영어교육학회 회원재무이사]{.tl-body}
+- [2025–Present]{.tl-date} [**Treasurer**, The Korea English Education Society (KEES)<br>한국영어교과교육학회 회원재무이사]{.tl-body}
+- [2024–Present]{.tl-date} [**Core Team Member**, TESOL Graphics]{.tl-body}
+- [2022–2024]{.tl-date} [**Steering Committee** (2023–2024) / **Member** (2022–2023)<br>Newsletter Sub-Committee, AAAL Graduate Student Council]{.tl-body}
+:::
+
+### University Service
+
+::: {.timeline}
+- [2023–2024]{.tl-date} [**Core Member**, Multiʻōlelo, University of Hawai‘i at Mānoa]{.tl-body}
+- [2022–2023]{.tl-date} [**Representative**, Kongari (콩알이), Korean Conversation Group, University of Hawai‘i at Mānoa]{.tl-body}
+- [2022–2023]{.tl-date} [**Representative**, Interuniversity PhD Student Network (iUP)<br>University of Hawai‘i at Mānoa, University of Western Ontario, and University College London]{.tl-body}
+- [2021–2023]{.tl-date} [**Student Representative**, Language Assessment at Mānoa (LA\@M), University of Hawai‘i at Mānoa]{.tl-body}
+:::

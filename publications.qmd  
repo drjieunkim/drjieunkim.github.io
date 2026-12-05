@@ -1,0 +1,46 @@
+---
+title: "Publications"
+---
+
+[Open Data]{.os-badge .data} [Open Materials]{.os-badge .materials} [Preregistered]{.os-badge .prereg} [Preprint]{.os-badge .preprint}  
+Badges indicate which open science practices each study follows.
+
+::: {.panel-tabset}
+
+## Journal Articles
+
+::: {.entry}
+**Kim, J.**, & Coauthor, A. (2026). Title of the article. *Journal Name, 00*(0), 00–00. https://doi.org/xx.xxxx  ← 교체
+
+[Open Data]{.os-badge .data} [Open Materials]{.os-badge .materials}
+
+[PDF](files/kim2026.pdf){.btn-pill} [DOI](https://doi.org/){.btn-pill} [OSF](https://osf.io/){.btn-pill}
+:::
+
+::: {.entry}
+**Kim, J.** (2025). Title of the article. *Journal Name, 00*(0), 00–00.  ← 교체
+
+[Preprint]{.os-badge .preprint}
+
+[PDF](files/kim2025.pdf){.btn-pill} [DOI](https://doi.org/){.btn-pill}
+:::
+
+## Book Chapters
+
+::: {.entry}
+**Kim, J.** (2025). Chapter title. In A. Editor (Ed.), *Book title* (pp. 00–00). Publisher.  ← 교체
+
+[DOI](https://doi.org/){.btn-pill}
+:::
+
+## Under Review
+
+::: {.entry}
+**Kim, J.** Title of manuscript. *Under review.*  ← 교체
+
+[Preprint]{.os-badge .preprint}
+
+[Preprint](https://osf.io/preprints){.btn-pill}
+:::
+
+:::

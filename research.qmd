@@ -1,0 +1,215 @@
+---
+title: "Research"
+---
+
+My research asks a simple question: **are language tests fair to everyone who takes them?**  
+I use quantitative methods and open science practices to study fairness, validity, and the impact of technology in language assessment.
+
+::: {.panel-tabset}
+
+## Research Themes
+
+### Fairness and Justice in Technology-Mediated Testing
+How do remote proctoring, test security measures, and computer-based delivery affect test-takers' experiences and opportunities? I examine whether these features introduce construct-irrelevant barriers, especially for test-takers who must interact in their second language.
+
+*Selected work:* [Remote proctoring (LAQ, 2023)](https://doi.org/10.1080/15434303.2023.2288251) · [Proctoring in a second language (TESOL Quarterly, 2026)](https://doi.org/10.1002/tesq.70135) · [Test security in validity theory (Language Testing, 2026)](https://doi.org/10.1177/02655322261490117)
+
+### AI and Automated Scoring
+As large language models enter language assessment, I evaluate their performance as scorers and item writers, and investigate how educators and test users perceive their fairness.
+
+*Selected work:* [LLM-based essay scoring (Assessing Writing, 2026)](https://doi.org/10.1016/j.asw.2026.101080) · [Educator perspectives on automated scoring (Assessing Writing, 2026)](https://doi.org/10.1016/j.asw.2026.101050) · [Systematic review of AI-assisted assessment (RMAL, 2026)](https://doi.org/10.1016/j.rmal.2026.100373)
+
+### Listening Assessment
+I study how test design choices, such as note-taking policies and visual input, shape listening test performance and test-taking processes, using experimental designs, DIF analysis, and eye-tracking.
+
+*Selected work:* [Handwritten versus typed notes (TESOL Quarterly, 2026)](https://doi.org/10.1002/tesq.70185) · [Measurement invariance across note-taking modes (LAQ, 2026)](https://doi.org/10.1080/15434303.2026.2765925) · [Web-based eye-tracking (International Journal of Listening, 2025)](https://doi.org/10.1080/10904018.2024.2420098)
+
+### Test Preparation and Washback
+How do high-stakes tests shape learning outside the classroom? I investigate test preparation practices and their implications for test validity.
+
+*Selected work:* [High-stakes writing test preparation (LEA, 2023)](https://doi.org/10.29140/lea.v6n1.1175) · [Digital hagwons and reading test preparation (RFL, 2024)](https://hdl.handle.net/10125/67463) · Duolingo English Test washback (Routledge, 2027)
+
+### Research Methods, Ethics, and Open Science
+I advocate for transparent and ethical quantitative research in applied linguistics, including conflict of interest disclosure and replication.
+
+*Selected work:* [Developer involvement and COI disclosure (RMAL, 2023)](https://doi.org/10.1016/j.rmal.2023.100060) · [Quantitative research ethics (Language Teaching, 2023)](https://doi.org/10.1017/S0261444823000253) · [Conceptual replication (SSLA, 2023)](https://doi.org/10.1017/S0272263123000086)
+
+## Dissertation
+
+### Handwritten Versus Typed Notes: The Impact of Note-Taking Modes in Second Language Listening Tests
+
+PhD Dissertation, Department of Second Language Studies, University of Hawai‘i at Mānoa, 2025  
+Advisor: Dr. Daniel R. Isbell
+
+[📄 PDF](files/dissertation.pdf){.btn-pill} [ScholarSpace](https://scholarspace.manoa.hawaii.edu/collections/c9d0f2c7-9afe-4584-8867-423279b6f99f){.btn-pill}
+
+#### Summary
+
+This study examined how note-taking mode (handwriting, typing, or none) affects L2 listening test performance, using TOEFL iBT lectures with 305 Korean adult learners.\
+Overall scores did not differ across modes, but DIF analyses flagged a few items favoring handwriting or typing, mostly among lower-ability test takers.\
+Handwritten notes contained more content, verbatim text, and nonlinguistic elements than typed notes, suggesting different listening processes and calling for evidence-based note-taking policies in standardized tests.
+
+#### Awards and Grants
+
+::: {.timeline}
+- [2025]{.tl-date} [**TOEFL Grant for Doctoral Research in Language Assessment**, Educational Testing Service (ETS)]{.tl-body}
+- [2024–2025]{.tl-date} [**Dai Ho Chun Fund for Graduate Fellowships**, University of Hawai‘i at Mānoa]{.tl-body}
+- [2024]{.tl-date} [**Duolingo English Test Doctoral Dissertation Award**, Duolingo English Test]{.tl-body}
+- [2024]{.tl-date} [**Doctoral Dissertation Grant (DDG)**, The International Research Foundation for English Language Education (TIRF)]{.tl-body}
+:::
+
+#### Related Publications
+
+::: {.ref-list}
+- **Kim, J.** (2026). Handwritten versus typed notes: The impact of note-taking modes in second language listening tests. *TESOL Quarterly*. Advance online publication. <https://doi.org/10.1002/tesq.70185>
+- **Kim, J.**, & Im, S. (2026). Evaluating note-taking modes in second language listening assessment: Measurement invariance between handwriting and typing. *Language Assessment Quarterly*. Advance online publication. <https://doi.org/10.1080/15434303.2026.2765925>
+:::
+
+## Conference Presentations
+
+### Featured
+
+::: {.entry}
+[🏆 MwALT Best Student Paper Award, 2023]{.entry-type}
+
+**Kim, J.** (2023, September). *Test takers' interaction with context videos in a video-based listening test: A conceptual replication and extension of Suvorov (2015)* [Paper presentation]. MidWest Association of Language Testers (MwALT), Illinois, United States.
+
+Related publication: [Second language listeners' emotion and eye gaze (International Journal of Listening, 2025)](https://doi.org/10.1080/10904018.2024.2420098)
+:::
+
+::: {.entry}
+[🏆 ECOLT Best Student Presentation Award, 2023]{.entry-type}
+
+**Kim, J.**, McGehee, M., & Reddy, A. (2023, October). *Streamlining a reading placement test: Insights from factor analysis and Rasch modeling* [Paper presentation]. East Coast Organization of Language Testers (ECOLT), Washington, DC, United States.
+:::
+
+::: {.entry}
+[LTRC 2026]{.entry-type}
+
+**Kim, J.** (2026, June). *Context matters: Proctor language and procedural equity in remote English testing* [Paper presentation]. Language Testing Research Colloquium (LTRC), Canada.
+
+Related publication: [Proctoring in a second language (TESOL Quarterly, 2026)](https://doi.org/10.1002/tesq.70135)
+:::
+
+::: {.entry}
+[AAAL 2026]{.entry-type}
+
+**Kim, J.**, & Holden, D. (2026, March). *Reimagining AI use in writing assessment: A comparative study of manual and automated GPT scoring* [Paper presentation]. American Association for Applied Linguistics (AAAL), United States.
+
+Related publication: [Reassessing automated essay scoring with large language models (Assessing Writing, 2026)](https://doi.org/10.1016/j.asw.2026.101080)
+:::
+
+### All Refereed Presentations
+
+::: {.ref-list}
+
+#### 2026
+
+- **Kim, J.**, Yi, J., Joo, S., & Jang, Y. (2026, October). *Multilingualism, consumer culture, and collective memory in urban Korea: The linguistic landscape of Itaewon* [Paper presentation]. STEM Conference, South Korea.
+- Chapman, M., **Kim, J.**, Kemp, J. A., Kim, A., & Willner, L. S. (2026, October). *Educator perspectives on the fairness of automated writing scoring and feedback for young multilingual learners* [Paper presentation]. Symposium on Second Language Writing (SSLW), Japan.
+- **Kim, J.**, & Kim, Y. (2026, June). *Validation of a CEFR-aligned Korean vocabulary profile: Insights from corpus data and machine learning* [Paper presentation]. International Conference on Korean Linguistics (ICKL), United Kingdom.
+- **Kim, J.** (2026, June). *Fairness in remote English testing: The role of proctor language* [Poster presentation]. European Second Language Association (EuroSLA) Conference, Portugal.
+- **Kim, J.** (2026, June). *Global standards, local practices: Rethinking note-taking modes in language testing* [Paper presentation]. Language Testing Research Colloquium (LTRC), Canada.
+- **Kim, J.** (2026, June). *Context matters: Proctor language and procedural equity in remote English testing* [Paper presentation]. Language Testing Research Colloquium (LTRC), Canada.
+- **Kim, J.**, Kim, H., & Nishizawa, H. (2026, June). *AI-assisted language assessment in the post-ChatGPT era: A scoping review (2023–2025)* [Poster presentation]. Language Testing Research Colloquium (LTRC), Canada.
+- **Kim, J.**, & Kim, Y. (2026, April). *A corpus-based approach to a CEFR-aligned Korean vocabulary profile* [Paper presentation]. American Association for Corpus Linguistics (AACL), United States.
+- **Kim, J.**, & Holden, D. (2026, March). *Reimagining AI use in writing assessment: A comparative study of manual and automated GPT scoring* [Paper presentation]. American Association for Applied Linguistics (AAAL), United States.
+
+#### 2025
+
+- **Kim, J.** (2025, December). *English testing in the digital era: Fairness in remote proctoring* [Paper presentation]. Korean Association for the Study of English Language and Linguistics (KASELL), South Korea.
+- Chapman, M., & **Kim, J.** (2025, November). *Educator perspectives on automated writing scoring for young language learners: Applying a fairness and justice lens* [Paper presentation]. Association for Language Testing and Assessment of Australia and New Zealand (ALTAANZ) Conference, Online.
+- **Kim, J.**, & Holden, D. (2025, May). *Revisiting accuracy and accessibility in GPT-based writing assessment: Insights from many-facet Rasch modeling* [Paper presentation]. Korean Association for the Study of English Language and Linguistics (KASELL), South Korea.
+- **Kim, J.**, & Holden, D. (2025, May). *AI for researchers or everyone? Reassessing the accuracy and accessibility of GPT-based essay scoring* [Paper presentation]. Computer-Assisted Language Instruction Consortium (CALICO), United States.
+- **Kim, J.** (2025, April). *Does handwriting outshine typing in second language listening? Insights from DIF and beyond* [Electronic poster presentation]. National Council on Measurement in Education (NCME), United States.
+- **Kim, J.** (2025, April). *Fairness in remote language testing: The role of proctoring language in test taker experience* [Paper presentation]. National Council on Measurement in Education (NCME), United States.
+- Isbell, D. R., Kremmel, B., & **Kim, J.** (2025, April). *Test security and validation arguments in language assessment* [Paper presentation]. National Council on Measurement in Education (NCME), United States.
+- **Kim, J.**, & Kim, Y. (2025, April). *Towards a comprehensive Korean vocabulary profile: A CEFR-aligned approach* [Paper presentation]. Language Assessment Research Conference (LARC), United States.
+- Isbell, D. R., Choe, A., Holden, D., Jocson, C. A., Kawasaki, A., **Kim, J.**, Kim, Y., Lee, S., McGehee, M., Nishizawa, H., Park, L., & Tang, A. (2025, April). *Investigating washback of the Duolingo English Test: A focus on test preparation activities* [Poster presentation]. Language Assessment Research Conference (LARC), United States.
+- **Kim, J.** (2025, March). *Is the pen mightier than the keyboard? Handwriting versus typing during second language listening tests* [Paper presentation]. American Association for Applied Linguistics (AAAL), United States.
+- Kim, A., **Kim, J.**, Chapman, M., Kemp, J., & Shafer Willner, L. (2025, March). *Educators' perspectives on automated writing scoring in high-stakes K–12 assessments* [Paper presentation]. American Association for Applied Linguistics (AAAL), United States.
+- Crowther, D., Isbell, D. R., **Kim, J.**, & Kim, Y. (2025, March). *Extrapolating TOEFL Essentials speaking to real-world academic speaking: Subjective evaluations and linguistic characteristics* [Paper presentation]. American Association for Applied Linguistics (AAAL), United States.
+- Isbell, D. R., Choe, A., Holden, D., Jocson, C. A., Kawasaki, A., **Kim, J.**, Kim, Y., Lee, S., McGehee, M., Nishizawa, H., Park, L., & Tang, A. (2025, February). *Investigating Duolingo English Test washback through test preparation activities* [Paper presentation]. Hawai‘i TESOL Conference, Hawai‘i, United States.
+
+#### 2024
+
+- Isbell, D. R., Crowther, D., **Kim, J.**, & Kim, Y. (2024, October). *TOEFL Essentials and speaking performance in academic settings: Investigating the relationships between test tasks and non-test academic tasks* [Paper presentation]. East Coast Organization of Language Testers (ECOLT), United States.
+- Crowther, D., Isbell, D. R., Kim, Y., & **Kim, J.** (2024, September). *The effects of Aptis speaking task demands on listeners' evaluations of L2 speech intelligibility* [Paper presentation]. Pronunciation in Second Language Learning and Teaching (PSLLT) Conference, United States.
+- **Kim, J.**, & Isbell, D. R. (2024, July). *Challenges and opportunities of OS for graduate students*. In *Open science in language testing: Bridging academic and industry perspectives* [Symposium]. Language Testing Research Colloquium (LTRC), Austria.
+- **Kim, J.**, & McGehee, M. (2024, July). *The process and impact of streamlining a placement test: Factor analysis and Rasch modeling in practice* [Poster presentation]. Language Testing Research Colloquium (LTRC), Austria.
+- Crowther, D., Isbell, D. R., Kim, Y., & **Kim, J.** (2024, April). *Comprehensibility in Aptis General Speaking: Investigating relationships among task demands, speaker performances, and listener understanding* [Paper presentation]. Language Assessment Research Conference (LARC), United States.
+- Isbell, D. R., Crowther, D., **Kim, J.**, & Kim, Y. (2024, April). *Investigating associations between linguistic characteristics of spoken performances across TOEFL Essentials and non-test academic tasks* [Work-in-progress presentation]. Language Assessment Research Conference (LARC), United States.
+- McGehee, M., **Kim, J.**, & Reddy, A. (2024, March). *Streamlining an institute-level reading placement test: Insights from factor analysis and Rasch modeling* [Roundtable presentation]. American Association for Applied Linguistics (AAAL), United States.
+
+#### 2023
+
+- **Kim, J.** (2023, November). *Test takers' attitudes towards at-home testing during and post pandemic* [Paper presentation]. Association for Language Testing and Assessment of Australia and New Zealand (ALTAANZ) Conference, Online.
+- **Kim, J.**, McGehee, M., & Reddy, A. (2023, October). *Streamlining a reading placement test: Insights from factor analysis and Rasch modeling* [Paper presentation]. East Coast Organization of Language Testers (ECOLT), Washington, DC, United States. 🏆 *Best Student Presentation Award*
+- **Kim, J.** (2023, October). *Exploring the interplay between viewing behavior, comprehension, and language anxiety in context video* [Paper presentation]. Applied Linguistics Association of Korea (ALAK) Conference, Jeju, South Korea.
+- **Kim, J.** (2023, September). *Test takers' interaction with context videos in a video-based listening test: A conceptual replication and extension of Suvorov (2015)* [Paper presentation]. MidWest Association of Language Testers (MwALT), Illinois, United States. 🏆 *Best Student Paper Award*
+- **Kim, J.** (2023, August). *Test takers' perceptions of the TOEFL iBT at home testing: Netnographic observation of Korean TOEFL forums* [Paper presentation]. Asia TEFL International Conference, South Korea.
+- Kremmel, B., Isbell, D. R., & **Kim, J.** (2023, June). *Remote proctoring in at-home language tests: Issues of validity, fairness, and justice* [Paper presentation]. European Association for Language Testing and Assessment (EALTA) Conference, Helsinki, Finland.
+- **Kim, J.** (2023, June). *Online high-stakes reading test preparation at popular cram schools in Korea* [Poster presentation]. Language Testing Research Colloquium (LTRC), New York, NY, United States.
+- Kremmel, B., **Kim, J.**, & Isbell, D. R. (2023, June). *Remote proctoring in at-home language tests: Issues of validity, fairness, and justice* [Paper presentation]. Language Testing Research Colloquium (LTRC), New York, NY, United States.
+- **Kim, J.** (2023, March). *Test-takers' perceptions of online language testing during and post pandemic* [Paper presentation]. TESOL Doctoral Forum, Portland, OR, United States.
+- Isbell, D. R., & **Kim, J.** (2023, March). *Developer involvement and conflict of interest in high-stakes English proficiency test validation research*. In *Ethics in applied linguistics research methods: Evidence and action* [Colloquium]. American Association for Applied Linguistics (AAAL), Portland, OR, United States.
+- **Kim, J.** (2023, March). *Test takers' perceptions of the TOEFL iBT at home testing* [Roundtable presentation]. AAAL Graduate Student Council Multilingual Matters Graduate Roundtable, Portland, OR, United States.
+- **Kim, J.** (2023, March). *Online high-stakes writing test preparation at popular cram schools in Korea* [Paper presentation]. British Council New Directions East Asia 2022 Post-Conference Webinars, Bali, Indonesia.
+- **Kim, J.** (2023, February). *Still giving candy? Revisiting Skinner's operant conditioning* [Paper presentation]. Hawai‘i TESOL Spring 2023 Conference, Hawai‘i, United States.
+- **Kim, J.** (2023, February). *"So is yours!": English speakers' reactions to compliments on their English proficiency* [Paper presentation]. 22nd SLAT Interdisciplinary Roundtable, Arizona, United States.
+
+#### 2022
+
+- **Kim, J.** (2022, November). *Videos in L2 language tests and listening anxiety: An eye-tracking study* [Poster presentation]. ACTFL Annual Convention, Boston, MA, United States.
+- Grüter, T., **Kim, J.**, Nishizawa, H., Wang, J., Alzahrani, R., Chang, Y.-T., Nguyen, H., Nuesser, M., Ohba, A., Roos, S., Yusa, M., & Zhu, Y. (2022, November). *L2 proficiency modulates attention to the mouth during speech processing: An extended replication of Birulés et al. (2020)* [Poster presentation]. Boston University Conference on Language Development (BUCLD), Boston, MA, United States.
+- **Kim, J.** (2022, October). *How cram schools "hack" into a high-stakes writing test* [Paper presentation]. ALAK International Conference & AILA East-Asia Forum, South Korea.
+- Isbell, D. R., Chang, Y.-T., Choe, A., Coney, N., Holden, D., **Kim, J.**, & Nishizawa, H. (2022, September). *Test use policy in a disrupted market: Making sense of multiple English proficiency test options for university admissions* [Roundtable presentation]. Language Assessment Research Conference (LARC), Chicago, IL, United States.
+- Kremmel, B., **Kim, J.**, & Isbell, D. R. (2022, September). *Remote proctoring in language testing: Implications for validity, fairness, and justice* [Paper presentation]. Language Assessment Research Conference (LARC), Chicago, IL, United States.
+- Grüter, T., **Kim, J.**, Nishizawa, H., Wang, J., Alzahrani, R., Chang, Y.-T., Nguyen, H., Nuesser, M., Ohba, A., Roos, S., Yusa, M., & Zhu, Y. (2022). *Does proficiency modulate attention to a talker's mouth? An extended replication of Birulés et al. (2020)* [Paper presentation]. 4th International Symposium on Bilingual and L2 Processing in Adults and Children (ISBPAC), Tromsø, Norway.
+- **Kim, J.** (2022). *Online TOEFL writing preparation at popular cram schools in Korea* [Paper presentation]. TESOL 2022 Doctoral Forum, United States.
+
+#### 2021
+
+- **Kim, J.** (2021). *Test-takers' perceptions of the TOEFL iBT Home Edition: Insights from a Korean online TOEFL community* [Paper presentation]. British Council New Directions East Asia Conference, Singapore. *Finalist, Best Student Research Idea*
+- **Kim, J.**, Han, S., & Lee, S.-K. (2021). *Accounting for second language unaccusativity and overpassivization: The role of input and conceptual biases* [Paper presentation]. 2021 Joint International Conference on English Teaching and Learning, South Korea.
+
+#### 2019
+
+- **Kim, J.**, & Lee, B. (2019). *When less is more: Korean EFL high school learners' performance on the fill-in-the-blank questions in Korean CSAT* [Paper presentation]. 2019 Joint International Conference on English Teaching and Learning, South Korea.
+
+:::
+
+## Collaborations & Testing Experience
+
+::: {.timeline}
+- [2024 Summer]{.tl-date} [**Summer Intern, Assessment and Research**, WIDA, USA<br>Analyzed data and wrote reports on research projects focused on automated writing scoring and speaking cognitive labs]{.tl-body}
+- [2023 Summer]{.tl-date} [**Summer Intern, Assessment and Research**, ACTFL, USA<br>Developed and reviewed test items, conducted a study on the Seal of Biliteracy, and prepared materials for a bias and sensitivity workshop]{.tl-body}
+- [2023]{.tl-date} [**Research Assistant** for Dr. Daniel R. Isbell and Dr. Dustin Crowther, University of Hawai‘i at Mānoa, USA<br>Collected data and co-authored papers on research projects related to TOEFL Essentials and Aptis]{.tl-body}
+:::
+
+## Grants & Awards
+
+### Research Grants and Awards
+
+::: {.timeline}
+- [2025]{.tl-date} [**Pearson Research Call**, Pearson]{.tl-body}
+- [2025]{.tl-date} [**STEM Research Fund**, Soongsil University]{.tl-body}
+- [2025]{.tl-date} [**TOEFL Grant for Doctoral Research in Language Assessment**, Educational Testing Service (ETS)]{.tl-body}
+- [2024]{.tl-date} [**Duolingo English Test Doctoral Dissertation Award**, Duolingo English Test]{.tl-body}
+- [2024]{.tl-date} [**Doctoral Dissertation Grant**, The International Research Foundation for English Language Education (TIRF)]{.tl-body}
+- [2024–2025]{.tl-date} [**Dai Ho Chun Fund for Graduate Fellowships**, University of Hawai‘i at Mānoa]{.tl-body}
+- [2024]{.tl-date} [**Elizabeth Spann Grant Award**, University of Hawai‘i at Mānoa]{.tl-body}
+- [2023]{.tl-date} [**Assessment Research Awards**, British Council]{.tl-body}
+:::
+
+### Honors and Fellowships
+
+::: {.timeline}
+- [2023]{.tl-date} [**Best Student Presentation Award**, East Coast Organization of Language Testers (ECOLT)]{.tl-body}
+- [2023]{.tl-date} [**Best Student Paper Award**, MidWest Association of Language Testers (MwALT)]{.tl-body}
+- [2021–2022]{.tl-date} [**Fulbright Graduate Student Program Award**]{.tl-body}
+:::
+
+*A complete list of grants and awards is available in my [CV](cv.qmd).*
+
+:::

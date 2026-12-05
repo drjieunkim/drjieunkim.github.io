@@ -1,0 +1,72 @@
+---
+title: "Jieun Kim, PhD"
+subtitle: "김지은 교수"
+image: images/profile.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 13em
+  links:
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0001-5924-370X
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=JifFpRIAAAAJ
+    - icon: journal-text
+      text: ResearchGate
+      href: https://www.researchgate.net/profile/Jieun-Kim-65
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/jieun-kim-751a70290
+---
+
+**Assistant Professor**  
+[Department of English Language and Literature](https://englan.ssu.ac.kr)  
+Soongsil University, Seoul, South Korea  
+숭실대학교 영어영문학과
+
+::: {.panel-tabset}
+
+## English
+
+I am an assistant professor in the Department of English Language and Literature at Soongsil University. I have dedicated my career to teaching and research in second language testing and assessment, with a focus on fairness, equity, and social justice. My research critically examines the biases and fairness in language assessments, particularly in high-stakes, computerized tests. My research methods are rooted in quantitative analysis, and I advocate for open science to promote transparency and ethical research practices.
+
+My future research will continue to focus on ensuring language assessments are equitable, particularly as digital technologies evolve. I am committed to advancing research methodologies and promoting practices that address the diverse needs of test-takers, especially those from underrepresented groups.
+
+📧 [jieunkim@ssu.ac.kr](mailto:jieunkim@ssu.ac.kr)
+
+## 한국어
+
+숭실대학교 영어영문학과 조교수 김지은입니다. 제2언어 평가(language testing and assessment)를 중심으로 연구와 교육을 해왔으며, 특히 평가의 공정성(fairness), 형평성(equity), 사회 정의(social justice)에 관심을 두고 있습니다. 고부담 시험, 특히 컴퓨터 기반 언어 시험에 존재할 수 있는 편향과 공정성 문제를 비판적으로 검토하는 연구를 하고 있습니다. 정량적 연구 방법을 바탕으로 하며, 연구의 투명성과 윤리를 위해 오픈 사이언스를 지향합니다.
+
+앞으로도 디지털 기술의 발전 속에서 언어 평가가 모든 수험자에게 공정하게 작동하도록 하는 연구를 이어가고자 합니다. 특히 소외된 집단을 포함한 다양한 수험자의 필요를 고려하는 평가 방법과 연구 방법론을 발전시키는 데 힘쓰고 있습니다.
+
+📧 [jieunkim@ssu.ac.kr](mailto:jieunkim@ssu.ac.kr) · 🧑‍🎓 [석사 지도학생 모집 안내](teaching.qmd#advising)
+
+:::
+
+## News
+
+::: {.news}
+- [2026]{.news-date} Received the Innovative Teaching Excellence Award
+- [2026]{.news-date} Now accepting new Master's advisees — [details](teaching.qmd#advising)
+- [2026]{.news-date} New articles published in TESOL Quarterly, Assessing Writing, Language Assessment Quarterly — [read](publications.qmd)
+:::
+
+## Interests
+
+- Language Testing
+- Research Methods and Ethics
+- Second Language Acquisition
+
+## Education
+
+- **PhD in Second Language Studies**, 2021–2025  
+  University of Hawai‘i at Mānoa
+- **Graduate Certificate in Measurement and Statistics**, 2022–2024  
+  University of Hawai‘i at Mānoa
+- **MA in Foreign Language Education**, 2017–2019  
+  Seoul National University
+- **BA in English Language Education**, 2007–2011  
+  Korea National University of Education

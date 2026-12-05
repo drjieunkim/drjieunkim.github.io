@@ -1,0 +1,168 @@
+---
+title: "Publications"
+---
+
+[Open Data]{.os-badge .data} [Open Materials]{.os-badge .materials} [Preregistered]{.os-badge .prereg} [Preprint]{.os-badge .preprint}  
+
+::: {.panel-tabset}
+
+## Journal Articles
+
+### 2026
+
+::: {.entry}
+**Kim, J.**, Yi, J., Joo, S., & Jang, Y. (2026). Multilingualism, consumer culture, and collective memory in urban Korea: The linguistic landscape of Itaewon. *Studies in Foreign Language Education, 40*(4), 133–157. <https://doi.org/10.16933/sfle.2026.40.4.133>
+:::
+
+::: {.entry}
+**Kim, J.**, & Im, S. (2026). Evaluating note-taking modes in second language listening assessment: Measurement invariance between handwriting and typing. *Language Assessment Quarterly*. Advance online publication. <https://doi.org/10.1080/15434303.2026.2765925>
+:::
+
+::: {.entry}
+Cardwell, R. L., Isbell, D. R., **Kim, J.**, Liao, M., Kremmel, B., Belzak, W. C. M., & LaFlair, G. T. (2026). Elevating test security in validity theory. *Language Testing*. Advance online publication. <https://doi.org/10.1177/02655322261490117>
+:::
+
+::: {.entry}
+**Kim, J.**, Nishizawa, H., & Kim, H. (2026). AI-assisted language assessment in the post-ChatGPT era: A systematic literature review. *Research Methods in Applied Linguistics, 5*(3), Article 100373. <https://doi.org/10.1016/j.rmal.2026.100373>
+
+[Open Data]{.os-badge .data}
+:::
+
+::: {.entry}
+Isbell, D. R., Crowther, D., **Kim, J.**, & Kim, Y. (2026). Investigating the real-world relevance of an academic English speaking test: Extrapolating subjective evaluations and linguistic performance characteristics. *Language Testing*. Advance online publication. <https://doi.org/10.1177/02655322261462515>
+
+[Open Materials]{.os-badge .materials}
+:::
+
+::: {.entry}
+**Kim, J.** (2026). Handwritten versus typed notes: The impact of note-taking modes in second language listening tests. *TESOL Quarterly*. Advance online publication. <https://doi.org/10.1002/tesq.70185>
+:::
+
+::: {.entry}
+**Kim, J.**, & Holden, D. (2026). Reassessing automated essay scoring with large language models: Evidence from API and GUI interfaces. *Assessing Writing, 69*, Article 101080. <https://doi.org/10.1016/j.asw.2026.101080>
+:::
+
+::: {.entry}
+**Kim, J.** (2026). Proctoring in a second language: Exploring fairness and justice in remote English language testing. *TESOL Quarterly*. Advance online publication. <https://doi.org/10.1002/tesq.70135>
+:::
+
+::: {.entry}
+**Kim, J.**, Chapman, M., Kim, A., Kemp, J. A., & Willner, L. S. (2026). Educator perspectives on automated writing scoring and feedback for young language learners: Applying a fairness and justice lens. *Assessing Writing, 69*, Article 101050. <https://doi.org/10.1016/j.asw.2026.101050>
+:::
+
+::: {.entry}
+**Kim, J.**, Han, S., & Lee, S.-K. (2026). *An accident was happened?* Conceptual and input biases in the overpassivization of English unaccusative verbs. *International Review of Applied Linguistics in Language Teaching, 64*(2). <https://doi.org/10.1515/iral-2024-0165>
+:::
+
+### 2025
+
+::: {.entry}
+Isbell, D. R., Crowther, D., **Kim, J.**, & Kim, Y. (2025). Intelligibility and comprehensibility in CEFR-aligned Aptis Speaking scores. *Studies in Language Assessment, 14*(1). <https://www.altaanz.org/7_sila_14_1__isbell-et-al.html>
+:::
+
+::: {.entry}
+Crowther, D., Isbell, D. R., Kim, Y., & **Kim, J.** (2025). The relationship between intelligibility and comprehensibility in second language speech. *Bilingualism: Language and Cognition*. Advance online publication. <https://doi.org/10.1017/S1366728925100606>
+:::
+
+::: {.entry}
+**Kim, J.**, & Lee, B. (2025). Finding the sweet spot: Strategic reading for fill-in-the-blank items. *Reading in a Foreign Language, 37*(1), 1–23. <https://hdl.handle.net/10125/67507>
+:::
+
+::: {.entry}
+**Kim, J.** (2025). Second language listeners' emotion and eye gaze: A web-based eye-tracking study. *International Journal of Listening, 39*(2), 133–149. <https://doi.org/10.1080/10904018.2024.2420098>
+
+[Open Data]{.os-badge .data}
+:::
+
+### 2024
+
+::: {.entry}
+**Kim, J.**, & Isbell, D. R. (2024). Test review: ACTFL Assessment of Performance Toward Proficiency in Languages (AAPPL). *Language Assessment Quarterly, 21*(4–5). <https://doi.org/10.1080/15434303.2024.2438983>
+:::
+
+::: {.entry}
+**Kim, J.** (2024). Inside the digital hagwons: High-stakes reading test preparation in Korea. *Reading in a Foreign Language, 36*(1), 1–21. <https://hdl.handle.net/10125/67463>
+:::
+
+### 2023
+
+::: {.entry}
+**Kim, J.** (2023). Memorizing and fabricating? Uncovering high-stakes writing test preparation. *Language Education & Assessment, 6*(1), 19–37. <https://doi.org/10.29140/lea.v6n1.1175>
+:::
+
+::: {.entry}
+Isbell, D. R., Kremmel, B., & **Kim, J.** (2023). Remote proctoring in language testing: Implications for fairness and justice. *Language Assessment Quarterly, 20*(4–5), 469–487. <https://doi.org/10.1080/15434303.2023.2288251>
+:::
+
+::: {.entry}
+Yaw, K., Andringa, S., Gass, S., Hancock, G., Isbell, D., **Kim, J.**, Kytö, M., Larsson, T., Plonsky, L., Sterling, S., & Wood, M. (2023). Discussions on the past, present, and future of quantitative research ethics in applied linguistics. *Language Teaching, 56*(4), 557–561. <https://doi.org/10.1017/S0261444823000253>
+:::
+
+::: {.entry}
+Isbell, D. R., & **Kim, J.** (2023). Developer involvement and COI disclosure in high-stakes English proficiency test validation research: A systematic review. *Research Methods in Applied Linguistics, 2*(3), Article 100060. <https://doi.org/10.1016/j.rmal.2023.100060>
+:::
+
+::: {.entry}
+Grüter, T., **Kim, J.**, Nishizawa, H., Wang, J., Alzahrani, R., Chang, Y.-T., Nguyen, H., Nuesser, M., Ohba, A., Roos, S., & Yusa, M. (2023). Language proficiency modulates listeners' selective attention to a talker's mouth: A conceptual replication of Birulés et al. (2020). *Studies in Second Language Acquisition, 45*(4), 1074–1089. <https://doi.org/10.1017/S0272263123000086>
+:::
+
+### 2020
+
+::: {.entry}
+**Kim, J.**, & Lee, B. (2020). Effects of topic prior knowledge and English language proficiency on EFL reading comprehension of two types of expository text. *Korean Journal of Applied Linguistics, 36*(3), 31–53. <https://doi.org/10.17154/kjal.2020.9.36.3.31>
+:::
+
+## Book Chapters
+
+::: {.entry}
+Isbell, D. R., Choe, A. T., Holden, D., Kawasaki, A., **Kim, J.**, Kim, Y., McGehee, M., Nishizawa, H., Park, L., & Tang, A. F. (2027). Investigating Duolingo English Test washback: A focus on test preparation activities. In B. Naismith, A. A. von Davier, J. Burstein, & G. T. LaFlair (Eds.), *The Routledge handbook of digital language assessment: Innovations and insights from the Duolingo English Test*. Routledge.
+:::
+
+::: {.entry}
+Iwaizumi, E., Cazares-Nuesser, M., & **Kim, J.** (2025). Writing Fridays: Connecting doctoral students across continents. In R. Cayley, F. Coll, & M. D. Newman (Eds.), *Writing together: Building social writing opportunities for graduate students*. Consortium on Graduate Communication. <https://doi.org/10.3998/mpub.12758836>
+:::
+
+## Preprints & Works in Preparation
+
+### Accepted / In Press
+
+::: {.entry}
+**Kim, J.**, Yeager, R., Isbell, D. R., & Liao, R. (in press). Note-taking in second language listening assessment. In E. Wagner & Y. In'nami (Eds.), *The theory and practice of second language listening assessment*. Applied Linguistics Press.
+
+[Accepted]{.entry-type}
+:::
+
+::: {.entry}
+Isbell, D. R., & **Kim, J.** (in press). Visual input and second language listening. In M. Reed & J. Levis (Eds.), *The handbook of second language listening*. Wiley-Blackwell.
+
+[Accepted]{.entry-type}
+:::
+
+::: {.entry}
+**Kim, J.** (in press). Trial and error in online data collection: Exploring web-based eye-tracking in applied linguistics. In M. Coss & C. Cinaglia (Eds.), *The story behind the study: Realities and dilemmas of designing, conducting, and reporting on research as applied linguistics doctoral students*. Applied Linguistics Press.
+
+[Accepted]{.entry-type}
+:::
+
+### Revise and Resubmit
+
+::: {.entry}
+**Kim, J.**, & McGehee, M. (revise and resubmit). Towards a systematic process for language test revision: A case of a streamlined placement test. *Language Assessment Quarterly*.
+
+[Revise & Resubmit]{.entry-type}
+:::
+
+::: {.entry}
+**Kim, J.**, Im, S., & Chung, W. (revise and resubmit). Evaluating LLM-generated reading test items: Psychometric properties, distractor functioning, and target difficulty across task types. *System*.
+
+[Revise & Resubmit]{.entry-type}
+:::
+
+### Under Review
+
+::: {.entry}
+**Kim, J.**, & Kim, Y. (under review). Towards a comprehensive Korean vocabulary profile: A CEFR-aligned approach. *Humanities and Social Sciences Communications*.
+
+[Under Review]{.entry-type}
+:::
+:::
