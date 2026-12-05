@@ -9,10 +9,11 @@ title: "Talks & Workshops"
 ::: {.entry}
 [2027.01.22–23]{.entry-date} [Featured Speaker · Upcoming]{.entry-type}
 
-**Navigating the Digital Shift: Note-Taking Modality Effects in L2 Listening Tests**\
+**Talk title** ← 발표 제목으로 교체  
 The 46th Thailand TESOL International Conference, The Crystal Hotel, Hat Yai, Thailand
 
 [Conference website](https://tesol.conferences.in.th){.btn-pill}
+:::
 
 ::: {.entry}
 [2026.12.19]{.entry-date} [Invited Colloquium · Upcoming]{.entry-type}
@@ -83,3 +84,10 @@ Research Methods Workshop (Session 2), The Korea English Education Society (KEES
 Research Methods Workshop (Session 1), The Korea English Education Society (KEES), approx. 100 registered participants  
 한국영어교과교육학회 첫 통계 특강
 :::
+
+:::
+
+---
+
+*Interested in inviting me for a talk or workshop on language testing, AI in assessment, or quantitative methods (e.g., Rasch measurement, statistics for language research)? Please contact me at [jieunkim@ssu.ac.kr](mailto:jieunkim@ssu.ac.kr).*  
+*언어평가, AI 기반 평가, 정량 연구방법(Rasch 측정, 통계) 관련 특강·워크숍·교원 연수 요청은 이메일로 연락 주세요.*
