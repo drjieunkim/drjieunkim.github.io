@@ -62,8 +62,6 @@ title: "Teaching"
 - [2013]{.tl-date} [**Grade 1 Award**, 7th Education Informatization Research Competition (Daejeon Preliminary), Daejeon Metropolitan Office of Education<br>제7회 교육정보화연구대회 대전예선대회 1등급<br>*맞춤형 디지털교과서와 함께 언제, 어디서나 U-learning English*]{.tl-body}
 - [2012, 2013]{.tl-date} [**Advising Teacher Award**, Middle School English Debate Contest, Daejeon Seobu District Office of Education<br>대전서부 중학생 영어토론대회 지도교사상]{.tl-body}
 - [2012]{.tl-date} [**Commendation for Educational Merit**, Superintendent of Daejeon Seobu District Office of Education<br>교육활동유공 교육장 표창]{.tl-body}
-- [2010]{.tl-date} [**Gold Prize**, English Teaching Demonstration Contest, Korea National University of Education<br>한국교원대학교 영어과 수업시연대회 금상]{.tl-body}
-- [2009]{.tl-date} [**Silver Prize**, Classroom Teaching Video Contest for Pre-service Teachers, Korea National University of Education<br>교육실습생 대상 수업동영상 공모 은상]{.tl-body}
 :::
 
 ### Certificates
