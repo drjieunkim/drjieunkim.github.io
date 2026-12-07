@@ -36,11 +36,7 @@ title: "Teaching"
 
 ::: {.timeline}
 - [2016–2021]{.tl-date} [**Full-time English Teacher**, Daedeok High School, Daejeon, South Korea<br>대전 대덕고등학교 영어교사 (2017–2018 대학원 파견 기간 제외)]{.tl-body}
-- [2019]{.tl-date} [**Mentor**, The Dream Ladder Scholarship Program of the Lottery Fund, South Korea<br>복권기금 꿈사다리 장학사업 멘토]{.tl-body}
-- [2015]{.tl-date} [**Program Coordinator**, English Reading School and International Class Exchange Program<br>영어독서학교 및 해외수업교류학교 운영]{.tl-body}
-- [2013–2014]{.tl-date} [**Program Coordinator**, Youth International Exchange Volunteer Corps<br>청소년국제교류봉사단 운영]{.tl-body}
 - [2011–2015]{.tl-date} [**Full-time English Teacher**, Daejeon Jeonmin Middle School, Daejeon, South Korea<br>대전전민중학교 영어교사]{.tl-body}
-- [2008]{.tl-date} [**Teaching Assistant**, Neungyule English Camp for Elementary School Students, Neungyule Education, South Korea<br>능률교육 초등학생 영어캠프 보조교사]{.tl-body}
 :::
 
 ## Teacher Education

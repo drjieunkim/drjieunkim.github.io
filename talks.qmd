@@ -47,7 +47,7 @@ Language Assessment and Technologies Research Group, National Institute of Educa
 ## Workshops & Teacher Training
 
 ::: {.entry}
-[2026.10–11]{.entry-date} [Teacher Training · Lead Instructor]{.entry-type}
+[2026.10–12]{.entry-date} [Teacher Training · Lead Instructor]{.entry-type}
 
 **서·논술형 문항 출제 (Constructed-Response and Essay Item Development)**  
 Capacity-Building Training for Item Writers of the AI Assessment System (K-DOT), Jeonbuk State Office of Education, organized by EBS Media  
