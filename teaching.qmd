@@ -60,7 +60,7 @@ title: "Teaching"
 ### Teaching Awards
 
 ::: {.timeline}
-- [2026]{.tl-date} [**Innovative Teaching Excellence Award**, College Education Innovation Center, Soongsil University<br>숭실대학교 교수학습혁신센터 Engaged Learning+ 수업 우수 교과목 선정]{.tl-body}
+- [2026]{.tl-date} [**Innovative Teaching Excellence Award**, Center for Teaching and Learning Innovation, Soongsil University<br>숭실대학교 교수학습혁신센터 Engaged Learning+ 수업 우수 교과목 선정]{.tl-body}
 - [2014]{.tl-date} [**Grade 3 Award**, 16th Classroom Teaching Improvement Research Competition, Daejeon Metropolitan Office of Education<br>제16회 교실수업개선실천사례 연구발표대회 3등급<br>*Flipped Class로 학습동기 grow, 영어실력 bloom*]{.tl-body}
 - [2013]{.tl-date} [**Minister's Award**, Free Semester Program Idea Contest, Ministry of Education<br>자유학기제 공모 교육부장관상]{.tl-body}
 - [2013]{.tl-date} [**Grade 1 Award**, 7th Education Informatization Research Competition (Daejeon Preliminary), Daejeon Metropolitan Office of Education<br>제7회 교육정보화연구대회 대전예선대회 1등급<br>*맞춤형 디지털교과서와 함께 언제, 어디서나 U-learning English*]{.tl-body}

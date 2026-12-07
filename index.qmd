@@ -8,7 +8,7 @@ about:
   image-width: 13em
   links:
     - icon: person-badge
-      text: ORCID
+      text: ORCiD
       href: https://orcid.org/0000-0001-5924-370X
     - icon: mortarboard
       text: Google Scholar
